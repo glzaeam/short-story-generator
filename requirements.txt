@@ -1,0 +1,6 @@
+numpy
+opencv-python-headless
+Pillow
+anthropic          # optional: AI story ideas and scripts
+faster-whisper     # optional: exact word timing from your recording
+# also needs ffmpeg + ffprobe on PATH
